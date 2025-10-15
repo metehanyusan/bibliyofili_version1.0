@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/kitapListFragment">
+
+    <fragment
+        android:id="@+id/kitapEkleFragment"
+        android:name="com.metehanyusan.bibliyofili.ui.KitapEkleFragment"
+        android:label="KitapEkleFragment">
+
+        <argument
+            android:name="kitap"
+            app:argType="com.metehanyusan.bibliyofili.data.Kitap"
+            android:defaultValue="@null"
+            app:nullable="true"/>
+        <action
+            android:id="@+id/action_kitapEkleFragment_to_kitapListFragment"
+            app:destination="@id/kitapListFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/kitapListFragment"
+        android:name="com.metehanyusan.bibliyofili.ui.KitapListFragment"
+        android:label="KitapListFragment" >
+        <action
+            android:id="@+id/action_kitapListFragment_to_kitapEkleFragment"
+            app:destination="@id/kitapEkleFragment" />
+        <action
+            android:id="@+id/action_kitapListFragment_to_kitapDetayFragment"
+            app:destination="@id/kitapDetayFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/kitapDetayFragment"
+        android:name="com.metehanyusan.bibliyofili.ui.KitapDetayFragment"
+        android:label="KitapDetayFragment">
+
+
+        <argument
+        android:name="kitap"
+        app:argType="com.metehanyusan.bibliyofili.data.Kitap" ></argument>
+        <action
+            android:id="@+id/action_kitapDetayFragment_to_kitapListFragment"
+            app:destination="@id/kitapListFragment" />
+
+    </fragment>
+
+
+</navigation>

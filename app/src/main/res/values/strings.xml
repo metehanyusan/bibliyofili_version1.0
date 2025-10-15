@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Bibliyofili</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="kitap_ekle">Kitap Ekle</string>
+    <string name="kitap_kapak">Kapak Seç</string>
+
+</resources>

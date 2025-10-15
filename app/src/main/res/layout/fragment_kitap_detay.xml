@@ -1,0 +1,126 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:showDividers="middle"
+        android:divider="?android:attr/dividerHorizontal"
+        android:dividerPadding="8dp">
+
+        <!-- Kapak Resmi -->
+        <ImageView
+            android:id="@+id/imgDetayKapak"
+            android:layout_width="150dp"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Kitap Bilgileri -->
+        <TextView
+            android:id="@+id/tvDetayBaslik"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kitap Adı"
+            android:textStyle="bold"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/tvDetayYazar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yazar Adı"
+            android:textSize="16sp"
+            android:textColor="#555555" />
+
+        <!-- ✅ Yeni: Kitap Türü -->
+        <TextView
+            android:id="@+id/tvDetayKategori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tür: Roman"
+            android:textSize="14sp"
+            android:textColor="#777777"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvDetayYayinevi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yayınevi"
+            android:textSize="14sp"
+            android:textColor="#888888" />
+        <Spinner
+            android:id="@+id/spinnerDetayDurum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"
+            android:layout_marginTop="8dp"
+            android:spinnerMode="dropdown" />
+
+
+        <TextView
+            android:id="@+id/tvDetaySayfa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="120 / 300 sayfa (%40)"
+            android:textSize="14sp"
+            android:layout_marginTop="12dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etKaldigimSayfa"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:inputType="number"
+                android:hint="Kaldığın sayfa" />
+
+            <Button
+                android:id="@+id/btnSayfaKaydet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Kaydet" />
+        </LinearLayout>
+
+
+        <!-- Not Ekleme Alanı -->
+        <EditText
+            android:id="@+id/etNotlar"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:hint="Notlarınızı buraya yazabilirsiniz..."
+            android:gravity="top|start"
+            android:background="@android:drawable/edit_text"
+            android:padding="12dp"
+            android:layout_marginTop="24dp"
+            android:inputType="textMultiLine" />
+
+        <Button
+            android:id="@+id/btnNotuKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notu Kaydet"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnKitapSil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kitabı Sil"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@android:color/holo_red_dark"
+            android:textColor="@android:color/white" />
+
+
+    </LinearLayout>
+</ScrollView>
